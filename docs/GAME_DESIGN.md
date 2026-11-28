@@ -1,7 +1,9 @@
 # Pocket Foundry — Living Design Record
 
 **Version:** 0.4 · 2026-11-26  
-**Status:** Art-first preproduction / experiment. Not a finalized game specification.  
+**Status:** Art-first preproduction / experiment. Not a finalized game specification.
+
+**Current milestone (2026-11-27):** Art-first preproduction has concluded for the initial slice. See [DEVELOPMENT_LOG.md](DEVELOPMENT_LOG.md) for current repository state, accepted Presentation 003 and Cardcraft direction, and the next integration tasks. The dated log supersedes the older preproduction priority and §15 handoff below. The Giant's HP-centric starter-deck proposal is shelved; his actual hook remains open. The historical v0.4 combat baseline remains in force unless explicitly superseded.  
 **Authority:** The user approves design decisions. Accepted baselines, provisional experiments, idea banks and parked concepts are distinct. Do not promote a suggestion into a rule without approval.
 
 **Current priority:** Establish a reliable repository/build workflow, then explore the world, lore, visual language and menagerie before expanding or implementing combat mechanics. The combat baseline below is pinned for later experimentation, not an instruction to start coding. See sections 10, 14 and 15 for the current handoff.
