@@ -1,5 +1,10 @@
 # Pocket Foundry — Development log
 
+## 2026-11-27 — Handoff 004 runtime artwork approval
+
+The owner confirmed that they created the artwork with AI assistance and approved public redistribution. Added the Handoff 004 runtime subtree and its manifest for Presentation 003. All 100 listed files matched the handoff byte counts and SHA-256 hashes, and all 52 scene image paths resolved. The Interface 001 production archives and provisional source crops remain outside Git. A physical-phone playtest is still pending.
+
+
 ## 2026-11-27 — Milestone 004 repository integration
 
 - Integrated Presentation 003 source on local branch `presentation-003` from `main` at `5c0d530`. Phaser starts the presentation at 430 × 800 with FIT and CENTER_BOTH. The loader uses Vite's base URL and reports missing runtime assets in the canvas. The existing template scene files remain available in the source tree.

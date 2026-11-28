@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Sneak micro symbol</title>
+  <path d="M19 37 Q23 23 32 17 Q36 14 40 14 Q47 19 51 29 L56 39 Q54 44 47 46 L38 51 Q34 47 26 45 Q19 42 19 37 Z" fill="#72859a" stroke="#282d36" stroke-width="3.3" stroke-linejoin="round"/>
+  <path d="M23 38 Q27 28 38 21 Q44 24 51 39 L38 46 Z" fill="#303848"/>
+  <path d="M24 33 Q36 28 48 30 Q45 38 38 39 Q30 39 24 33 Z" fill="#eee9d8"/>
+  <path d="M34 30 L40 29 Q40 36 37 36 Q34 36 34 30 Z" fill="#303848"/>
+  <path d="M36 5 C18 7 8 21 9 36 C11 53 25 61 40 58 C50 56 57 49 60 39 C54 48 47 52 37 52 C21 52 14 42 15 31 C15 20 23 10 36 5 Z" fill="#c0c6cb" stroke="#292d36" stroke-width="3" stroke-linejoin="round"/>
+</svg>

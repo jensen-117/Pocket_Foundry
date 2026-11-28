@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Pierce micro symbol</title>
+  <g stroke="#29272a" stroke-width="3" stroke-linejoin="round">
+    <path d="M5 5 L29 12 L22 16 L32 26 L41 17 L46 22 L37 31 L60 54 L54 60 L31 37 L22 46 L17 41 L26 32 L16 22 L12 29 Z" fill="#e0d7bb"/>
+    <path d="M8 8 L23 13 L18 16 Z" fill="#fff4d7" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,1305 @@
+{
+  "schema": "pocket_foundry.vslice.art.004",
+  "status": "Handoff 004 runtime assets; public redistribution approved by the owner; verified with Presentation 003",
+  "path_base": "public/ (runtime URLs use Vite base path as appropriate)",
+  "files": [
+    {
+      "path": "assets/pocket_foundry/creatures/rockmole_cub.webp",
+      "sha256": "e8db80d1f956ac187cdbd186a8aa873fae8bbde61d2dea7c12752c5a24b9ad49",
+      "bytes": 248284,
+      "source": "Ascent Production Pass 001 / candidates/creatures/rockmole_cub.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "rockmole_cub",
+      "dimensions": [
+        784,
+        608
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/rockmole_worker.webp",
+      "sha256": "e4ae0de4c9d23245878e59122b480222b922d5c04bffbca1841521efb03712da",
+      "bytes": 232492,
+      "source": "Ascent Production Pass 001 / candidates/creatures/rockmole_worker.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "rockmole_worker",
+      "dimensions": [
+        784,
+        507
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/rockmole_star_faced.webp",
+      "sha256": "a6695517db2306163c1dd3b2ba23faf3f5746b0eb197ec109e78d404f83d1b68",
+      "bytes": 289540,
+      "source": "Ascent Production Pass 001 / candidates/creatures/rockmole_star_faced.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "rockmole_star_faced",
+      "dimensions": [
+        784,
+        590
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/rockmole_bull.webp",
+      "sha256": "72606106e62d236b23c0e85a66aad2d2944d1d2dad7d71caf3ea27bb01379d60",
+      "bytes": 392374,
+      "source": "Ascent Production Pass 001 / candidates/creatures/rockmole_bull.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "rockmole_bull",
+      "dimensions": [
+        685,
+        784
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/rockborer.webp",
+      "sha256": "d9371191b9ef34e21a541a810924e77790332b4310223ee97b8fdf32ea2e6ccb",
+      "bytes": 334478,
+      "source": "Ascent Production Pass 001 / candidates/creatures/rockborer.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "rockborer",
+      "dimensions": [
+        784,
+        537
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/granite_venom.webp",
+      "sha256": "89fff4b78fcdc14973330aa22e86a52366ae6cb6414847d79495779132210ba8",
+      "bytes": 516910,
+      "source": "Ascent Production Pass 001 / candidates/creatures/granite_venom.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "granite_venom",
+      "dimensions": [
+        784,
+        639
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/jewelfang.webp",
+      "sha256": "add00fd53e8e8a9af92959d0ea851ef695ac2feb6b44342d177dd742daaaa74a",
+      "bytes": 254820,
+      "source": "Ascent Production Pass 001 / candidates/creatures/jewelfang.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "jewelfang",
+      "dimensions": [
+        784,
+        549
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/rock_queen.webp",
+      "sha256": "4341574badda0c4036655f67589537eb4f99bb9f2c2682fcbb90759da469e9c4",
+      "bytes": 360510,
+      "source": "Ascent Production Pass 001 / candidates/creatures/rock_queen.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "rock_queen",
+      "dimensions": [
+        784,
+        695
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/jelly_slime.webp",
+      "sha256": "330f21367be2c5ea6f0bd3d9b02d56998a853d012d637527eda220a858b3130f",
+      "bytes": 198616,
+      "source": "Ascent Production Pass 001 / candidates/creatures/jelly_slime.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "jelly_slime",
+      "dimensions": [
+        784,
+        527
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/metal_eating_ooze.webp",
+      "sha256": "9ab7a9defa7fb5ed5e72ef29d9a885d9ccdb8d0171299a1e3c3608e32bb8517d",
+      "bytes": 232936,
+      "source": "Ascent Production Pass 001 / candidates/creatures/metal_eating_ooze.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "metal_eating_ooze",
+      "dimensions": [
+        784,
+        414
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/glowing_slime.webp",
+      "sha256": "bdf7ba1a25377cf1321c2abba157ff78cf7f87178542810e99ba3fd8814b9cf0",
+      "bytes": 322132,
+      "source": "Ascent Production Pass 001 / candidates/creatures/glowing_slime.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "glowing_slime",
+      "dimensions": [
+        605,
+        784
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/millennia_slime.webp",
+      "sha256": "01cac7d62f61d3932972e2b81e1eb14907349bfe6f3237e9f1e3c8bd2e87aea1",
+      "bytes": 224974,
+      "source": "Ascent Production Pass 001 / candidates/creatures/millennia_slime.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "millennia_slime",
+      "dimensions": [
+        784,
+        437
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/juvenile_rook.webp",
+      "sha256": "d08c2fc5676319838155236dddda8c65937b973750b03b11d2e52665f64fda9d",
+      "bytes": 261446,
+      "source": "Ascent Production Pass 001 / candidates/creatures/juvenile_rook.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "juvenile_rook",
+      "dimensions": [
+        784,
+        561
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/rook_deadeye.webp",
+      "sha256": "cf044ac76f764904ccdb6c407dd87255521903938c5c11bf38b03c4274004bcc",
+      "bytes": 335522,
+      "source": "Ascent Production Pass 001 / candidates/creatures/rook_deadeye.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "rook_deadeye",
+      "dimensions": [
+        767,
+        682
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/rook_diver.webp",
+      "sha256": "8f89158ab78298d56ae112219a3b64a246e949124d1497b8eb3d5ceb2cdbf4f6",
+      "bytes": 228104,
+      "source": "Ascent Production Pass 001 / candidates/creatures/rook_diver.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "rook_diver",
+      "dimensions": [
+        784,
+        487
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/rook_ripper.webp",
+      "sha256": "09ef523a495370526cb846b71cf77f76920249687700d7f04265127da97e96fd",
+      "bytes": 281252,
+      "source": "Ascent Production Pass 001 / candidates/creatures/rook_ripper.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "rook_ripper",
+      "dimensions": [
+        784,
+        527
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/rockwolf_pup.webp",
+      "sha256": "574ce232d98e8246120606ac6201c6e0203bff83ec3b833aaef91534efcad5f7",
+      "bytes": 240726,
+      "source": "Ascent Production Pass 001 / candidates/creatures/rockwolf_pup.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "rockwolf_pup",
+      "dimensions": [
+        784,
+        492
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/rockwolf_hunter.webp",
+      "sha256": "8eb4547d1ca7d00d893c7d7dc74a202d062a7d8fd4d92df7d6075ef89f7f986c",
+      "bytes": 228482,
+      "source": "Ascent Production Pass 001 / candidates/creatures/rockwolf_hunter.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "rockwolf_hunter",
+      "dimensions": [
+        784,
+        486
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/rockwolf_shaman.webp",
+      "sha256": "77d3d46c76a806597a5624ac5ae2fb8974d3623b9c9a23a62f5f4779901330dd",
+      "bytes": 284208,
+      "source": "Ascent Production Pass 001 / candidates/creatures/rockwolf_shaman.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "rockwolf_shaman",
+      "dimensions": [
+        784,
+        642
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/rockwolf_alpha.webp",
+      "sha256": "44fbef3cbbe056c506953c18dd08365a157a045c3377a5e1337f21039cb3993c",
+      "bytes": 304148,
+      "source": "Ascent Production Pass 001 / candidates/creatures/rockwolf_alpha.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "rockwolf_alpha",
+      "dimensions": [
+        784,
+        623
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/rockwolf_she_devil.webp",
+      "sha256": "1974ddfbd988feac07da0547734829fdc21c0a5cba0476b3838e19c447af9f64",
+      "bytes": 193694,
+      "source": "Ascent Production Pass 001 / candidates/creatures/rockwolf_she_devil.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "rockwolf_she_devil",
+      "dimensions": [
+        425,
+        784
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/rockwolf_matriarch.webp",
+      "sha256": "f3122f4e08ce8e5ecf3d5b9ae60df5356cf7f145cea3a31ad7bdcb11d6711843",
+      "bytes": 272800,
+      "source": "Ascent Production Pass 001 / candidates/creatures/rockwolf_matriarch.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "rockwolf_matriarch",
+      "dimensions": [
+        784,
+        579
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/cairnhorn.webp",
+      "sha256": "2d39ccb276c1192dde69016e0aa28f90aa3c3eac73461f86222523e035bbce3b",
+      "bytes": 354546,
+      "source": "Ascent Production Pass 001 / candidates/creatures/cairnhorn.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "cairnhorn",
+      "dimensions": [
+        784,
+        696
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/slateback.webp",
+      "sha256": "6d4f04d6d2254fa65b042f5ee21cb6f3c9a74952a89e12c17f0d808e809ae82f",
+      "bytes": 243144,
+      "source": "Ascent Production Pass 001 / candidates/creatures/slateback.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "slateback",
+      "dimensions": [
+        784,
+        520
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/punk_bat_slasher.webp",
+      "sha256": "cae2ae1417d86df41ddb483236f9ad3ea3c9c52beb2ecd1b9cb9775e20fc0f75",
+      "bytes": 170480,
+      "source": "Ascent Production Pass 001 / candidates/creatures/punk_bat_slasher.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "punk_bat_slasher",
+      "dimensions": [
+        784,
+        479
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/punk_bat_singer.webp",
+      "sha256": "1a48b1a5407b753e5f1880dbab2ed31df77eb66a3a98792c7db6d762b0cc16aa",
+      "bytes": 252508,
+      "source": "Ascent Production Pass 001 / candidates/creatures/punk_bat_singer.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "punk_bat_singer",
+      "dimensions": [
+        784,
+        561
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/creatures/punk_bat_biter.webp",
+      "sha256": "80f897ffe63e5258eef12aa836d1b9b566518e9446bcb016253de2cc3777e912",
+      "bytes": 326552,
+      "source": "Ascent Production Pass 001 / candidates/creatures/punk_bat_biter.webp",
+      "status": "integration_candidate",
+      "provenance": "User-supplied Gemini-generated illustration; no external license verification performed",
+      "creature_id": "punk_bat_biter",
+      "dimensions": [
+        784,
+        573
+      ],
+      "mode": "RGBA",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/backgrounds/mountain_terrace_01.webp",
+      "sha256": "d0a795aa57c06abfc1e742bdf48ba6141a811b5fca8e23ea704f3dfef56c772a",
+      "bytes": 114904,
+      "source": "Stagecraft 003 embedded background 2A",
+      "status": "prototype_contact_sheet_derivative",
+      "provenance": "User-supplied Midjourney generated background; full-resolution individual original not substituted",
+      "dimensions": [
+        1024,
+        573
+      ],
+      "mode": "RGB",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/backgrounds/sandstone_basin_01.webp",
+      "sha256": "0c9680758068c444e2b7013b015225b81062be774fa9593ccfb7e63749ef91bb",
+      "bytes": 137972,
+      "source": "Stagecraft 003 embedded background 8B",
+      "status": "prototype_contact_sheet_derivative",
+      "provenance": "User-supplied Midjourney generated background; full-resolution individual original not substituted",
+      "dimensions": [
+        1024,
+        573
+      ],
+      "mode": "RGB",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/backgrounds/mineral_hollow_01.webp",
+      "sha256": "dc6f34edfd807fca13f2ff32f7316b80f4d51837b466b2e489d64e1bc5dc5c51",
+      "bytes": 101248,
+      "source": "Stagecraft 003 embedded background 11D",
+      "status": "prototype_contact_sheet_derivative",
+      "provenance": "User-supplied Midjourney generated background; full-resolution individual original not substituted",
+      "dimensions": [
+        1024,
+        574
+      ],
+      "mode": "RGB",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/backgrounds/forest_waterside_01.webp",
+      "sha256": "756fd4f888bab982c1bf7f6948dbe08343611adbee3aa0a5036befb9e6c80e47",
+      "bytes": 174998,
+      "source": "Stagecraft 003 embedded background 15B",
+      "status": "prototype_contact_sheet_derivative",
+      "provenance": "User-supplied Midjourney generated background; full-resolution individual original not substituted",
+      "dimensions": [
+        1024,
+        573
+      ],
+      "mode": "RGB",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/backgrounds/petrified_roots_01.webp",
+      "sha256": "695f0a00ae62d88bec16a4d3f2d7255453f3391658e3ae4c901a7c82b197ccd2",
+      "bytes": 138984,
+      "source": "Stagecraft 003 embedded background 18D",
+      "status": "prototype_contact_sheet_derivative",
+      "provenance": "User-supplied Midjourney generated background; full-resolution individual original not substituted",
+      "dimensions": [
+        1024,
+        574
+      ],
+      "mode": "RGB",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/backgrounds/jadeflower_valley_01.webp",
+      "sha256": "2391770d89e2418b3f55954639c800fb52e0110651265de084d208a98f368b9b",
+      "bytes": 188562,
+      "source": "Stagecraft 003 embedded background 20B",
+      "status": "prototype_contact_sheet_derivative",
+      "provenance": "User-supplied Midjourney generated background; full-resolution individual original not substituted",
+      "dimensions": [
+        1024,
+        573
+      ],
+      "mode": "RGB",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/data/stagecraft_layouts.json",
+      "sha256": "f0a1a4dab33de8efd610d74b6f75f79c9274fca39f2e84f232f0446dd7029c71",
+      "bytes": 21426,
+      "source": "Stagecraft 003 placement + explicit texture paths",
+      "status": "integration_candidate"
+    },
+    {
+      "path": "assets/pocket_foundry/data/creature_anchors.json",
+      "sha256": "40b60d8784b18f96121e538962479286af2df21bfcd57a16e3eb6d894fc81308",
+      "bytes": 13468,
+      "source": "Ascent_Placement_001.json sprites",
+      "status": "integration_candidate"
+    },
+    {
+      "path": "assets/pocket_foundry/portraits/hero_giant_portrait_neutral.webp",
+      "sha256": "0620be9910b745c98ffe49533007fad6c24d621d0848ce48579c1cd9dbe43cea",
+      "bytes": 241788,
+      "source": "First Party Portraits 003 / utlanning_Single_close-up_bust_portrait_of_the_exact_northern_24f299af-a7be-4c22-a5cc-10ac9a57d6cd_0.png",
+      "status": "prototype_portrait_matte_pending",
+      "hero": "giant",
+      "state": "neutral",
+      "dimensions": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/portraits/hero_giant_portrait_victory.webp",
+      "sha256": "3d3c75584da0d4fb8a4beca6a8b8b73ee6e2adbab53e5f59d69c021fb45a5f56",
+      "bytes": 273098,
+      "source": "First Party Portraits 003 / utlanning_Single_close-up_bust_portrait_of_the_exact_northern_d0e9f023-dedd-401c-82a0-7d4bbfbc500c_2.png",
+      "status": "prototype_portrait_matte_pending",
+      "hero": "giant",
+      "state": "victory",
+      "dimensions": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/portraits/hero_giant_portrait_alert.webp",
+      "sha256": "d459a26e8366a50d0ecaf65b23484647c1e0734e58b4cfb90ce8a397e99b1622",
+      "bytes": 309912,
+      "source": "First Party Portraits 003 / utlanning_Single_close-up_bust_portrait_of_the_exact_northern_2a464cb6-65f9-40c6-b4c6-248762128865_1.png",
+      "status": "prototype_portrait_matte_pending",
+      "hero": "giant",
+      "state": "status",
+      "dimensions": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/portraits/hero_giant_portrait_angry.webp",
+      "sha256": "da74bf5cadbf3c6bf0d745cadfd09705b3d4b9092127e1f80394f609fb2be902",
+      "bytes": 244450,
+      "source": "First Party Portraits 003 / utlanning_Single_close-up_bust_portrait_of_the_exact_northern_a3c45bfe-f04f-4a59-8c74-c8b1606e8b4b_2.png",
+      "status": "prototype_portrait_matte_pending",
+      "hero": "giant",
+      "state": "low_hp",
+      "dimensions": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/portraits/hero_shadow_portrait_neutral.webp",
+      "sha256": "8eb8a8ad75b28f0ead89b6d6ddaa777605cc80c89297299b5dd39694116d21db",
+      "bytes": 226366,
+      "source": "First Party Portraits 003 / shadow6.png",
+      "status": "prototype_portrait_matte_pending",
+      "hero": "shadow",
+      "state": "neutral",
+      "dimensions": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/portraits/hero_shadow_portrait_victory.webp",
+      "sha256": "9c0588e424b5cbdf2a1e1f1185cb7a369863698338deb607ce27d71206d7d363",
+      "bytes": 226116,
+      "source": "First Party Portraits 003 / shadow2.png",
+      "status": "prototype_portrait_matte_pending",
+      "hero": "shadow",
+      "state": "victory",
+      "dimensions": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/portraits/hero_shadow_portrait_annoyed.webp",
+      "sha256": "6c5575f4ea8f3fc3d69b96adea96b71d5cc2bf0d0deff023a1c548768b1e7129",
+      "bytes": 244538,
+      "source": "First Party Portraits 003 / shadow3.png",
+      "status": "prototype_portrait_matte_pending",
+      "hero": "shadow",
+      "state": "status",
+      "dimensions": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/portraits/hero_shadow_portrait_angry.webp",
+      "sha256": "4bea171c905d822a2efc67c0e5de7b62d518bcb9af0089f5b9d695bae6b7382c",
+      "bytes": 232162,
+      "source": "First Party Portraits 003 / shadow4.png",
+      "status": "prototype_portrait_matte_pending",
+      "hero": "shadow",
+      "state": "low_hp",
+      "dimensions": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/portraits/hero_apothecary_portrait_neutral.webp",
+      "sha256": "d373f2524586b924642a003b6ed18cee266bcd402e522b22cad6eba6f8990647",
+      "bytes": 175922,
+      "source": "First Party Portraits 003 / Gemini_Generated_Image_k4m62kk4m62kk4m6.jpg",
+      "status": "prototype_portrait_matte_pending",
+      "hero": "apothecary",
+      "state": "neutral",
+      "dimensions": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/portraits/hero_apothecary_portrait_victory.webp",
+      "sha256": "d39a613cb8385481b6979f60e0dbb2ce7b069063bac3d1fe815e1ab8f5feda42",
+      "bytes": 188626,
+      "source": "First Party Portraits 003 / Gemini_Generated_Image_w5iscqw5iscqw5is.jpg",
+      "status": "prototype_portrait_matte_pending",
+      "hero": "apothecary",
+      "state": "victory",
+      "dimensions": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/portraits/hero_apothecary_portrait_annoyed.webp",
+      "sha256": "cb72023e1da8d164aa4bd09f594e74d572df1d147cdc1b664fe3b0b5ad978b57",
+      "bytes": 200320,
+      "source": "First Party Portraits 003 / Gemini_Generated_Image_z1cx4oz1cx4oz1cx.jpg",
+      "status": "prototype_portrait_matte_pending",
+      "hero": "apothecary",
+      "state": "status",
+      "dimensions": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/portraits/hero_apothecary_portrait_hurt.webp",
+      "sha256": "319272036e47e0139a6f1418c4f73832cec9f3925e73e671db51c81d45e0e65b",
+      "bytes": 175962,
+      "source": "First Party Portraits 003 / Gemini_Generated_Image_2m2kbu2m2kbu2m2k.jpg",
+      "status": "prototype_portrait_matte_pending",
+      "hero": "apothecary",
+      "state": "low_hp",
+      "dimensions": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/pocket_foundry/data/hero_portraits.json",
+      "sha256": "10337a41dfcd07eabb15537e9902d79ac10c730835d99238930232832eec54cf",
+      "bytes": 1064,
+      "source": "First Party Portraits 003 state mappings",
+      "status": "integration_candidate"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/fx/pierce/fx_pierce.json",
+      "sha256": "173595a23b64d25aadc9727fdc68601adfd6a6a7071c61b58a9cdb80131d915f",
+      "bytes": 6533,
+      "source": "Interface 001 Development Exports / exports/fx/pierce/fx_pierce.json",
+      "status": "integration_candidate"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/fx/pierce/fx_pierce_01.png",
+      "sha256": "ce7982858505d9f08e96260eedd6618e0cbdfce1a091aa9ead67a5a1660ba22c",
+      "bytes": 10101,
+      "source": "Interface 001 Development Exports / exports/fx/pierce/fx_pierce_01.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        256,
+        198
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/fx/pierce/fx_pierce_02.png",
+      "sha256": "21074ecd60159120ac43a2ccc4d6db18de6f4f17f7711d6cdb149db731b107ae",
+      "bytes": 13068,
+      "source": "Interface 001 Development Exports / exports/fx/pierce/fx_pierce_02.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        256,
+        198
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/fx/pierce/fx_pierce_03.png",
+      "sha256": "578512999e506383b9ac0da0316b99a05e83667feb4407651e73c35f3693c9ca",
+      "bytes": 34412,
+      "source": "Interface 001 Development Exports / exports/fx/pierce/fx_pierce_03.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        256,
+        198
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/fx/pierce/fx_pierce_04.png",
+      "sha256": "f1899ac3f2805a8c1f7753e74a16569fe43447501732ec26959d39c522f5769e",
+      "bytes": 31154,
+      "source": "Interface 001 Development Exports / exports/fx/pierce/fx_pierce_04.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        256,
+        198
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/fx/pierce/fx_pierce_05.png",
+      "sha256": "819196b1d15ad64451d7c82bc6889f18dfe74647af5d83b2f86adeece0daf941",
+      "bytes": 8014,
+      "source": "Interface 001 Development Exports / exports/fx/pierce/fx_pierce_05.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        256,
+        198
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/fx/pierce/fx_pierce_atlas.png",
+      "sha256": "929af7e24d0352854c165fe1409bcabc574cbdea05b92868eead8d2769ac0618",
+      "bytes": 94979,
+      "source": "Interface 001 Development Exports / exports/fx/pierce/fx_pierce_atlas.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        1280,
+        198
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/glyphs/damage_crush.png",
+      "sha256": "22a115f1dc2ca2e0d23ece651873b4b0feb9fd5d2f274743361a58bca3dda236",
+      "bytes": 11116,
+      "source": "Interface 001 Development Exports / exports/glyphs/damage_crush.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/glyphs/damage_magic.png",
+      "sha256": "c95e4ca4ee7dbe88b5694231d52d4e08ee2dbc5a0d39eeebcb990b42e0bf698a",
+      "bytes": 13841,
+      "source": "Interface 001 Development Exports / exports/glyphs/damage_magic.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/glyphs/damage_slash.png",
+      "sha256": "7c7d5b69fae22f5192578335ba8e9bf0fc0f90c174468de55718ca1bae311c41",
+      "bytes": 9571,
+      "source": "Interface 001 Development Exports / exports/glyphs/damage_slash.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/glyphs/resource_currency.png",
+      "sha256": "f8b4dcb5a5aa2c26ddb2f67730c70d5d609d6848922d499bc5ad8ba75ba55ff0",
+      "bytes": 26385,
+      "source": "Interface 001 Development Exports / exports/glyphs/resource_currency.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/glyphs/resource_guard.png",
+      "sha256": "0bb6958a270121e3fd1b3f7cf2db33434bf81beb8257782ce78daab4fc40417e",
+      "bytes": 19639,
+      "source": "Interface 001 Development Exports / exports/glyphs/resource_guard.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/glyphs/resource_hp.png",
+      "sha256": "d80d7cd5c9fff1eb05410e9e2d9c93358d43635c99d9a21af7ecab8bdd6ac9f2",
+      "bytes": 19849,
+      "source": "Interface 001 Development Exports / exports/glyphs/resource_hp.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/glyphs/resource_mp.png",
+      "sha256": "e84086f1789d5d40480ba6a061063f0373d736d8ff7e50b62f6fe07d7150af4d",
+      "bytes": 18541,
+      "source": "Interface 001 Development Exports / exports/glyphs/resource_mp.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/glyphs/resource_sneak.png",
+      "sha256": "7cf23972f92fe41a53647462f264ecd87d4ec5447aac5246030f3d43c54e0470",
+      "bytes": 21955,
+      "source": "Interface 001 Development Exports / exports/glyphs/resource_sneak.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/glyphs/resource_sp.png",
+      "sha256": "8beccb6593bf7c8040a440c8a650b5dc0ba7b221747767606325851b261b0b69",
+      "bytes": 27523,
+      "source": "Interface 001 Development Exports / exports/glyphs/resource_sp.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/glyphs/status_bleed.png",
+      "sha256": "b2bbdb136a0d32f667842c7e744200a0b7179637805186b5ea498ec96727de5f",
+      "bytes": 16728,
+      "source": "Interface 001 Development Exports / exports/glyphs/status_bleed.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/glyphs/status_burn.png",
+      "sha256": "650b28f8d698e842fe76079fc78900c2f0690e8dcc0f5a1970b11d468248532d",
+      "bytes": 15764,
+      "source": "Interface 001 Development Exports / exports/glyphs/status_burn.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/glyphs/status_poison.png",
+      "sha256": "40e444db8ea8d3257310e76f4530d55da6e54a6c73ae26e0418d9a32205710fe",
+      "bytes": 15228,
+      "source": "Interface 001 Development Exports / exports/glyphs/status_poison.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/interface/button_secondary_base.png",
+      "sha256": "3ee4d5e039c45125b9ce44bc6d0478e498559f1a03145834514642207f51d9c2",
+      "bytes": 44358,
+      "source": "Interface 001 Development Exports / exports/interface/button_secondary_base.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        408,
+        140
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/interface/target_bullseye.png",
+      "sha256": "aff60c0b0d0a35364f5b39c7a17659b0b0751351fb159623b871d1a1ae44caf5",
+      "bytes": 6046,
+      "source": "Interface 001 Development Exports / exports/interface/target_bullseye.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/interface/target_bullseye.svg",
+      "sha256": "6bf12966e3e13bd2204398bdcb20d87d74f5c1b7b6486fa3bdc0996a7c5fdded",
+      "bytes": 455,
+      "source": "Interface 001 Development Exports / exports/interface/target_bullseye.svg",
+      "status": "integration_candidate"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/interface/target_corners.png",
+      "sha256": "de0b2999dc79a2025d475a5d30142efed2ed61a8d5d6cc969857575df9ca22a8",
+      "bytes": 1698,
+      "source": "Interface 001 Development Exports / exports/interface/target_corners.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/interface/target_corners.svg",
+      "sha256": "ff5a320decaac08d335e6ddf965fe4cb30fe228b1be1af145f80b5aae1371470",
+      "bytes": 434,
+      "source": "Interface 001 Development Exports / exports/interface/target_corners.svg",
+      "status": "integration_candidate"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/micro/damage_crush_micro.png",
+      "sha256": "50547cc1b4a1a0cb40eb2a74841deea459deb78c03a70a4edead75c8f9e92252",
+      "bytes": 3209,
+      "source": "Interface 001 Development Exports / exports/micro/damage_crush_micro.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/micro/damage_crush_micro.svg",
+      "sha256": "6260558a11bda028e58e415b4b3b54a527b96d1a4d943d80ee9c55f85a48f3ad",
+      "bytes": 552,
+      "source": "Interface 001 Development Exports / exports/micro/damage_crush_micro.svg",
+      "status": "integration_candidate"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/micro/damage_magic_micro.png",
+      "sha256": "02bdfefd4713fefd41ed4f3c487004dddc0b24b1dc2e22bb1087cd7f0978c6a8",
+      "bytes": 6281,
+      "source": "Interface 001 Development Exports / exports/micro/damage_magic_micro.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/micro/damage_magic_micro.svg",
+      "sha256": "92d33efe11990feee42677866f2fdc3e1704d49b7d68efeebe853a90a0c174e8",
+      "bytes": 461,
+      "source": "Interface 001 Development Exports / exports/micro/damage_magic_micro.svg",
+      "status": "integration_candidate"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/micro/damage_pierce_micro.png",
+      "sha256": "4f1279b8f908918a2b596de4eaf4818240ed0c308fe896e3fbd318428f0762a5",
+      "bytes": 3702,
+      "source": "Interface 001 Development Exports / exports/micro/damage_pierce_micro.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/micro/damage_pierce_micro.svg",
+      "sha256": "2ff4797bab337804b24b8a5216e8a486b0cdf29365423504fd7b16943c48a338",
+      "bytes": 401,
+      "source": "Interface 001 Development Exports / exports/micro/damage_pierce_micro.svg",
+      "status": "integration_candidate"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/micro/damage_slash_micro.png",
+      "sha256": "94f61e3469579cbaec24f301fde20c51539a4eb1df89271991162ce223c16d25",
+      "bytes": 4389,
+      "source": "Interface 001 Development Exports / exports/micro/damage_slash_micro.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/micro/damage_slash_micro.svg",
+      "sha256": "75e7fa4850ba745e9faccf4eab626cfa46405a87ec1c4aa81773f5133b78a5dd",
+      "bytes": 515,
+      "source": "Interface 001 Development Exports / exports/micro/damage_slash_micro.svg",
+      "status": "integration_candidate"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/micro/resource_guard_micro.png",
+      "sha256": "419700f2420f00ccd5a0e3f2ab6514ef299998ff025c077dbab4b2de9bb918c6",
+      "bytes": 5243,
+      "source": "Interface 001 Development Exports / exports/micro/resource_guard_micro.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/micro/resource_guard_micro.svg",
+      "sha256": "d41a354837678d2b6e50b4ab95bf49a15e8f4cdf3be30992cc58890970bed63e",
+      "bytes": 376,
+      "source": "Interface 001 Development Exports / exports/micro/resource_guard_micro.svg",
+      "status": "integration_candidate"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/micro/resource_hp_micro.png",
+      "sha256": "54681511c7fade6fecaae21785e3fd1924a4f62d1355579e37609289910e8fe1",
+      "bytes": 4605,
+      "source": "Interface 001 Development Exports / exports/micro/resource_hp_micro.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/micro/resource_hp_micro.svg",
+      "sha256": "468d21308e1e4129453db747a692007eb17028df6d76b1cda872522f09e7c17f",
+      "bytes": 391,
+      "source": "Interface 001 Development Exports / exports/micro/resource_hp_micro.svg",
+      "status": "integration_candidate"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/micro/resource_mp_micro.png",
+      "sha256": "192eae7aad1074335aae90afbe183a01402f56030619853acc0e1a831d265acb",
+      "bytes": 5587,
+      "source": "Interface 001 Development Exports / exports/micro/resource_mp_micro.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/micro/resource_mp_micro.svg",
+      "sha256": "a41dc32ab077b8ae2bbd54d54ff62cbd9c16f8891c217f610cd2d07d0a97b5d3",
+      "bytes": 511,
+      "source": "Interface 001 Development Exports / exports/micro/resource_mp_micro.svg",
+      "status": "integration_candidate"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/micro/resource_sneak_micro.png",
+      "sha256": "3f156832fc42b1f8b09e8cd74e9e01d7b43ed2492ac09360a8300fa97d67533d",
+      "bytes": 9255,
+      "source": "Interface 001 Development Exports / exports/micro/resource_sneak_micro.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/micro/resource_sneak_micro.svg",
+      "sha256": "22dbfd5e4ee5e37e3514db2fbb5f69994f296f130c6290e242377e08334ced4b",
+      "bytes": 741,
+      "source": "Interface 001 Development Exports / exports/micro/resource_sneak_micro.svg",
+      "status": "integration_candidate"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/micro/resource_sp_micro.png",
+      "sha256": "1a2a12c51c10f9a372f0edf0622a588244f744df154445c8c2eed16ee3e38546",
+      "bytes": 9124,
+      "source": "Interface 001 Development Exports / exports/micro/resource_sp_micro.png",
+      "status": "integration_candidate",
+      "dimensions": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/ui/micro/resource_sp_micro.svg",
+      "sha256": "4ac8f7f4777b26aa3e4d56ea308c32660e142ac6eac344c7ed8dcd45dafecea2",
+      "bytes": 1270,
+      "source": "Interface 001 Development Exports / exports/micro/resource_sp_micro.svg",
+      "status": "integration_candidate"
+    },
+    {
+      "path": "assets/pocket_foundry/map/boss.png",
+      "sha256": "a94362ba563f3c287607623728b9bdb688694ccbbceb901b09d77e85b68ed0b0",
+      "bytes": 47925,
+      "source": "Presentation 003 / map assets",
+      "status": "integration_candidate",
+      "provenance": "User-provided generated map sheet / Presentation 003 processing; redistribution rights not independently verified",
+      "dimensions": [
+        180,
+        180
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/map/elite.png",
+      "sha256": "273092023e742c5cf08a26568782e9ad2177b26a0554908a5a33ac1a695e9f92",
+      "bytes": 48612,
+      "source": "Presentation 003 / map assets",
+      "status": "integration_candidate",
+      "provenance": "User-provided generated map sheet / Presentation 003 processing; redistribution rights not independently verified",
+      "dimensions": [
+        180,
+        180
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/map/event_fight.png",
+      "sha256": "1728ce817e195fa85e4793f96dbe7dfa4cfc374cee0ac2813eced21b2dbd4244",
+      "bytes": 45413,
+      "source": "Presentation 003 / map assets",
+      "status": "integration_candidate",
+      "provenance": "User-provided generated map sheet / Presentation 003 processing; redistribution rights not independently verified",
+      "dimensions": [
+        180,
+        180
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/map/fight.png",
+      "sha256": "a7cfaa06e9820ce906eed5d018ed3062885cdb97611983ccb36d923aa20a0717",
+      "bytes": 37921,
+      "source": "Presentation 003 / map assets",
+      "status": "integration_candidate",
+      "provenance": "User-provided generated map sheet / Presentation 003 processing; redistribution rights not independently verified",
+      "dimensions": [
+        180,
+        180
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/map/merchant.png",
+      "sha256": "c89ba96997a00509029b5d9ff448d7586fa812a8748e065001d80546861a9634",
+      "bytes": 41363,
+      "source": "Presentation 003 / map assets",
+      "status": "integration_candidate",
+      "provenance": "User-provided generated map sheet / Presentation 003 processing; redistribution rights not independently verified",
+      "dimensions": [
+        180,
+        180
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/map/mystery.png",
+      "sha256": "55daa1bebe21169f861609691b1ceb96b3a64c4167fc2f57c74d01734d607f77",
+      "bytes": 44389,
+      "source": "Presentation 003 / map assets",
+      "status": "integration_candidate",
+      "provenance": "User-provided generated map sheet / Presentation 003 processing; redistribution rights not independently verified",
+      "dimensions": [
+        180,
+        180
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/map/parchment.jpg",
+      "sha256": "8dc6a68165b25572aea493b6be6daebfe50afe4ee8fa167dfb69976c4a12f4b4",
+      "bytes": 101966,
+      "source": "Presentation 003 / map assets",
+      "status": "integration_candidate",
+      "provenance": "User-provided generated map sheet / Presentation 003 processing; redistribution rights not independently verified",
+      "dimensions": [
+        1584,
+        367
+      ],
+      "mode": "RGB",
+      "format": "JPEG"
+    },
+    {
+      "path": "assets/pocket_foundry/map/rest.png",
+      "sha256": "4e12a7f53c36296f6912d1eb96d9edee27437c56ab9c25f884d357a26e9be3e2",
+      "bytes": 33473,
+      "source": "Presentation 003 / map assets",
+      "status": "integration_candidate",
+      "provenance": "User-provided generated map sheet / Presentation 003 processing; redistribution rights not independently verified",
+      "dimensions": [
+        180,
+        180
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    },
+    {
+      "path": "assets/pocket_foundry/map/source_manifest.json",
+      "sha256": "f952e92342d690901189aa502275ef13a70fd4db2acfe424d203888f38c851c6",
+      "bytes": 1681,
+      "source": "Presentation 003 / map assets",
+      "status": "integration_candidate",
+      "provenance": "User-provided generated map sheet / Presentation 003 processing; redistribution rights not independently verified"
+    },
+    {
+      "path": "assets/pocket_foundry/map/title.png",
+      "sha256": "e354dee1a518c5152cc1ba638354612b45bd426501fd8c2348e7ea6e04a54f05",
+      "bytes": 55548,
+      "source": "Presentation 003 / map assets",
+      "status": "integration_candidate",
+      "provenance": "User-provided generated map sheet / Presentation 003 processing; redistribution rights not independently verified",
+      "dimensions": [
+        820,
+        310
+      ],
+      "mode": "RGBA",
+      "format": "PNG"
+    }
+  ]
+}

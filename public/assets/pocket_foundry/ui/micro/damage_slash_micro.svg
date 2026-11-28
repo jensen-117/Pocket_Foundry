@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Slash micro symbol</title>
+  <g transform="rotate(-45 32 32)" stroke="#29272a" stroke-width="3" stroke-linejoin="round">
+    <path d="M28 39 H36 V62 L37 64 V67 H27 V64 L28 62 Z" fill="#c89c6c"/>
+    <path d="M32 -5 L38 9 V39 L32 43 L26 39 V9 Z" fill="#e9e9df"/>
+    <path d="M32 1 L36.4 10 V38 L32 40 Z" fill="#9aaeb7" stroke="none"/>
+    <path d="M18 39 Q32 42 46 39 L45 45 Q32 48 19 45 Z" fill="#c6bb9b"/>
+  </g>
+</svg>

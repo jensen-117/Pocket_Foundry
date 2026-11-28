@@ -1,0 +1,313 @@
+{
+  "sequence": "pierce",
+  "status": "verified development export",
+  "layout": "horizontal",
+  "image": "fx_pierce_atlas.png",
+  "atlas_sha256": "929af7e24d0352854c165fe1409bcabc574cbdea05b92868eead8d2769ac0618",
+  "atlas_size_px": [
+    1280,
+    198
+  ],
+  "canvas_size_px": [
+    256,
+    198
+  ],
+  "source_units_to_canvas_px": 0.5,
+  "coordinate_system": "Top-left origin, x right and y down. Rectangles are half-open. Source canvas may extend beyond the sheet and is padded transparent.",
+  "pivot_xy_px": [
+    201,
+    101
+  ],
+  "pivot_normalized": [
+    0.78515625,
+    0.51010101010101
+  ],
+  "anchor": "Tip of the charge and thrust, then impact and center of clearing fragments. Keep this point on the intended contact through rotation or mirroring.",
+  "nominal_orientation": "right",
+  "frame_order": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "loop": false,
+  "total_duration_ms": 250,
+  "timing_status": "suggested initial tuning",
+  "alpha_mode": "straight RGBA, approximate coverage recovered from a single RGB plate",
+  "blend": "normal source-over",
+  "color_space": "sRGB ICC embedded in source JPEG and in exported PNGs",
+  "source_original": "source_bundle/originals/fx_pierce.jpg",
+  "source_sha256": "6b3805601c6a0e4069690fc7aeb83d717dec1e39b263d9ce1eb949aefcde1198",
+  "master_id": "fx_pierce_strip",
+  "method": "Manual contact and ownership bounds on complete strip. Fit the two checker plateaus and their soft edges in unpainted areas. Recover positive light with an ink-coverage estimate at solid strokes. Preserve measured negative blue ink on pose 02 and 03 along the shaft axis. Decontaminate edge colors before common 1:2 reduction.",
+  "source_limit": "Soft glow opacity is estimated. Pale leading glint and terminal gold decay naturally have less contrast on cream. Horizontal and rotated field checks use ordinary source-over blending.",
+  "sampling": "Individual PNGs or clamped atlas rects. Mipmaps off for this unguttered atlas.",
+  "frames": [
+    {
+      "index": 1,
+      "filename": "fx_pierce_01.png",
+      "sha256": "ce7982858505d9f08e96260eedd6618e0cbdfce1a091aa9ead67a5a1660ba22c",
+      "rect_xywh_px": [
+        0,
+        0,
+        256,
+        198
+      ],
+      "pivot_xy_px": [
+        201,
+        101
+      ],
+      "source_anchor_xy_px": [
+        302,
+        433
+      ],
+      "source_visible_ltrb_px": [
+        115,
+        367,
+        315,
+        497
+      ],
+      "source_sampling_guard_ltrb_px": [
+        91,
+        352,
+        320,
+        511
+      ],
+      "source_canvas_ltrb_px": [
+        -100,
+        231,
+        412,
+        627
+      ],
+      "alpha_bounds_ltrb_px": [
+        107,
+        68,
+        208,
+        133
+      ],
+      "size_px": [
+        256,
+        198
+      ],
+      "duration_ms": 35,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "partial_alpha_pixels": 2761
+    },
+    {
+      "index": 2,
+      "filename": "fx_pierce_02.png",
+      "sha256": "21074ecd60159120ac43a2ccc4d6db18de6f4f17f7711d6cdb149db731b107ae",
+      "rect_xywh_px": [
+        256,
+        0,
+        256,
+        198
+      ],
+      "pivot_xy_px": [
+        201,
+        101
+      ],
+      "source_anchor_xy_px": [
+        739,
+        433
+      ],
+      "source_visible_ltrb_px": [
+        348,
+        387,
+        755,
+        486
+      ],
+      "source_sampling_guard_ltrb_px": [
+        331,
+        355,
+        756,
+        507
+      ],
+      "source_canvas_ltrb_px": [
+        337,
+        231,
+        849,
+        627
+      ],
+      "alpha_bounds_ltrb_px": [
+        6,
+        78,
+        209,
+        129
+      ],
+      "size_px": [
+        256,
+        198
+      ],
+      "duration_ms": 45,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "partial_alpha_pixels": 3982
+    },
+    {
+      "index": 3,
+      "filename": "fx_pierce_03.png",
+      "sha256": "578512999e506383b9ac0da0316b99a05e83667feb4407651e73c35f3693c9ca",
+      "rect_xywh_px": [
+        512,
+        0,
+        256,
+        198
+      ],
+      "pivot_xy_px": [
+        201,
+        101
+      ],
+      "source_anchor_xy_px": [
+        1090,
+        433
+      ],
+      "source_visible_ltrb_px": [
+        779,
+        257,
+        1144,
+        582
+      ],
+      "source_sampling_guard_ltrb_px": [
+        765,
+        230,
+        1158,
+        601
+      ],
+      "source_canvas_ltrb_px": [
+        688,
+        231,
+        1200,
+        627
+      ],
+      "alpha_bounds_ltrb_px": [
+        45,
+        13,
+        228,
+        175
+      ],
+      "size_px": [
+        256,
+        198
+      ],
+      "duration_ms": 65,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "partial_alpha_pixels": 9150
+    },
+    {
+      "index": 4,
+      "filename": "fx_pierce_04.png",
+      "sha256": "f1899ac3f2805a8c1f7753e74a16569fe43447501732ec26959d39c522f5769e",
+      "rect_xywh_px": [
+        768,
+        0,
+        256,
+        198
+      ],
+      "pivot_xy_px": [
+        201,
+        101
+      ],
+      "source_anchor_xy_px": [
+        1476,
+        433
+      ],
+      "source_visible_ltrb_px": [
+        1179,
+        251,
+        1570,
+        580
+      ],
+      "source_sampling_guard_ltrb_px": [
+        1178,
+        244,
+        1582,
+        591
+      ],
+      "source_canvas_ltrb_px": [
+        1074,
+        231,
+        1586,
+        627
+      ],
+      "alpha_bounds_ltrb_px": [
+        53,
+        8,
+        249,
+        174
+      ],
+      "size_px": [
+        256,
+        198
+      ],
+      "duration_ms": 60,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "partial_alpha_pixels": 7536
+    },
+    {
+      "index": 5,
+      "filename": "fx_pierce_05.png",
+      "sha256": "819196b1d15ad64451d7c82bc6889f18dfe74647af5d83b2f86adeece0daf941",
+      "rect_xywh_px": [
+        1024,
+        0,
+        256,
+        198
+      ],
+      "pivot_xy_px": [
+        201,
+        101
+      ],
+      "source_anchor_xy_px": [
+        1889,
+        434
+      ],
+      "source_visible_ltrb_px": [
+        1620,
+        319,
+        1936,
+        525
+      ],
+      "source_sampling_guard_ltrb_px": [
+        1590,
+        307,
+        1954,
+        537
+      ],
+      "source_canvas_ltrb_px": [
+        1487,
+        232,
+        1999,
+        628
+      ],
+      "alpha_bounds_ltrb_px": [
+        67,
+        43,
+        225,
+        148
+      ],
+      "size_px": [
+        256,
+        198
+      ],
+      "duration_ms": 45,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "partial_alpha_pixels": 1909
+    }
+  ]
+}

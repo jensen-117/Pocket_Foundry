@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Crush micro symbol</title>
+  <g transform="rotate(-45 32 32)" stroke="#29272a" stroke-width="3" stroke-linejoin="round">
+    <path d="M28 17 H36 V65 L35 67 H29 L28 65 Z" fill="#c89c6c"/>
+    <path transform="translate(0 3)" d="M14 7 H21 L23 10 H41 L43 7 H50 V27 H43 L41 24 H23 L21 27 H14 Z" fill="#c3cacc"/>
+    <path transform="translate(0 3)" d="M16 20 H21 L23 17 H41 L43 20 H48 V25 H44 L42 22 H22 L20 25 H16 Z" fill="#819198" stroke="none"/>
+  </g>
+</svg>

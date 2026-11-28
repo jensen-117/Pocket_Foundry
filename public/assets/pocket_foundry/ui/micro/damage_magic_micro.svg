@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Magic micro symbol</title>
+  <path d="M32 3 L36.3 23 L48.8 15.2 L41 27.7 L61 32 L41 36.3 L48.8 48.8 L36.3 41 L32 61 L27.7 41 L15.2 48.8 L23 36.3 L3 32 L23 27.7 L15.2 15.2 L27.7 23 Z" fill="#ad87ec" stroke="#302637" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M32 15 L34.5 28.5 L48 32 L34.5 35.5 L32 49 L29.5 35.5 L16 32 L29.5 28.5 Z" fill="#f0e5ff"/>
+</svg>

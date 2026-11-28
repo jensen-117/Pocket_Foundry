@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>MP micro symbol</title>
+  <path d="M32 4 C32 16 38 19 36 28 Q34 34 37 35 C41 38 46 26 46 19 C48 28 55 32 54 42 C53 53 45 59 32 59 C20 59 11 52 10 41 C8 28 20 23 23 14 C23 20 22 24 22 27 C29 23 30 14 32 4 Z" fill="#69aedb" stroke="#24303f" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M32 35 C31 41 24 44 25 49 C26 54 31 56 36 53 C41 50 40 46 38 42 C37 46 34 47 33 45 Q31 42 32 35 Z" fill="#c7edfa"/>
+</svg>

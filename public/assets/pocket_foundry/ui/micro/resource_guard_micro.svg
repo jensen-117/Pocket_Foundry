@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Guard micro symbol</title>
+  <path d="M32 4 Q42 11 56 13 L55 29 C54 42 45 52 32 60 C19 52 10 42 9 29 L8 13 Q22 11 32 4 Z" fill="#c8d2d4" stroke="#292d32" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M32 10 Q40 15 51 17 L50 29 C49 39 42 48 32 54 Z" fill="#8898a0"/>
+</svg>

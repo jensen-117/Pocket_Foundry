@@ -1,0 +1,81 @@
+{
+  "fight": {
+    "source": "Gemini_Generated_Image_q43g6uq43g6uq43g.jpg",
+    "crop": [
+      91,
+      113,
+      313,
+      339
+    ],
+    "processing": "provisional neutral-checker mask; verify edge quality"
+  },
+  "elite": {
+    "source": "Gemini_Generated_Image_q43g6uq43g6uq43g.jpg",
+    "crop": [
+      360,
+      99,
+      596,
+      347
+    ],
+    "processing": "provisional neutral-checker mask; verify edge quality"
+  },
+  "boss": {
+    "source": "Gemini_Generated_Image_q43g6uq43g6uq43g.jpg",
+    "crop": [
+      628,
+      90,
+      877,
+      352
+    ],
+    "processing": "provisional neutral-checker mask; verify edge quality"
+  },
+  "event_fight": {
+    "source": "Gemini_Generated_Image_q43g6uq43g6uq43g.jpg",
+    "crop": [
+      909,
+      115,
+      1142,
+      340
+    ],
+    "processing": "provisional neutral-checker mask; verify edge quality"
+  },
+  "mystery": {
+    "source": "Gemini_Generated_Image_q43g6uq43g6uq43g.jpg",
+    "crop": [
+      1188,
+      121,
+      1415,
+      341
+    ],
+    "processing": "provisional neutral-checker mask; verify edge quality"
+  },
+  "merchant": {
+    "source": "Gemini_Generated_Image_q43g6uq43g6uq43g.jpg",
+    "crop": [
+      1454,
+      121,
+      1683,
+      334
+    ],
+    "processing": "provisional neutral-checker mask; verify edge quality"
+  },
+  "rest": {
+    "source": "Gemini_Generated_Image_q43g6uq43g6uq43g.jpg",
+    "crop": [
+      1713,
+      108,
+      1977,
+      344
+    ],
+    "processing": "provisional neutral-checker mask; verify edge quality"
+  },
+  "parchment": {
+    "source": "Gemini_Generated_Image_q43g6uq43g6uq43g.jpg",
+    "crop": [
+      227,
+      591,
+      1811,
+      958
+    ]
+  }
+}

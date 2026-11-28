@@ -1,0 +1,20 @@
+{
+  "giant": {
+    "neutral": "assets/pocket_foundry/portraits/hero_giant_portrait_neutral.webp",
+    "victory": "assets/pocket_foundry/portraits/hero_giant_portrait_victory.webp",
+    "status": "assets/pocket_foundry/portraits/hero_giant_portrait_alert.webp",
+    "low_hp": "assets/pocket_foundry/portraits/hero_giant_portrait_angry.webp"
+  },
+  "shadow": {
+    "neutral": "assets/pocket_foundry/portraits/hero_shadow_portrait_neutral.webp",
+    "victory": "assets/pocket_foundry/portraits/hero_shadow_portrait_victory.webp",
+    "status": "assets/pocket_foundry/portraits/hero_shadow_portrait_annoyed.webp",
+    "low_hp": "assets/pocket_foundry/portraits/hero_shadow_portrait_angry.webp"
+  },
+  "apothecary": {
+    "neutral": "assets/pocket_foundry/portraits/hero_apothecary_portrait_neutral.webp",
+    "victory": "assets/pocket_foundry/portraits/hero_apothecary_portrait_victory.webp",
+    "status": "assets/pocket_foundry/portraits/hero_apothecary_portrait_annoyed.webp",
+    "low_hp": "assets/pocket_foundry/portraits/hero_apothecary_portrait_hurt.webp"
+  }
+}

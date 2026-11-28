@@ -1,0 +1,848 @@
+{
+  "rockmole_cub": {
+    "type": "grounded",
+    "anchor_xy": [
+      500,
+      599
+    ],
+    "anchor_uv": [
+      0.637755,
+      0.985197
+    ],
+    "support_samples_xy": [
+      [
+        162,
+        565
+      ],
+      [
+        500,
+        599
+      ]
+    ],
+    "description": "Forward digging paw and near hind foot",
+    "visible_bounds_ltrb": [
+      8,
+      8,
+      776,
+      600
+    ],
+    "export_size_wh": [
+      784,
+      608
+    ],
+    "family_relative_scale": 0.65,
+    "scale_reference": "Rockmole Worker"
+  },
+  "rockmole_worker": {
+    "type": "grounded",
+    "anchor_xy": [
+      547,
+      495
+    ],
+    "anchor_uv": [
+      0.697704,
+      0.976331
+    ],
+    "support_samples_xy": [
+      [
+        140,
+        428
+      ],
+      [
+        547,
+        495
+      ]
+    ],
+    "description": "Outstretched foreclaw and opposing hind foot",
+    "visible_bounds_ltrb": [
+      9,
+      8,
+      776,
+      496
+    ],
+    "export_size_wh": [
+      784,
+      507
+    ],
+    "family_relative_scale": 1,
+    "scale_reference": "Rockmole Worker"
+  },
+  "rockmole_star_faced": {
+    "type": "grounded",
+    "anchor_xy": [
+      625,
+      581
+    ],
+    "anchor_uv": [
+      0.797194,
+      0.984746
+    ],
+    "support_samples_xy": [
+      [
+        204,
+        537
+      ],
+      [
+        625,
+        581
+      ]
+    ],
+    "description": "Lower foreclaws and planted hind foot",
+    "visible_bounds_ltrb": [
+      8,
+      9,
+      775,
+      582
+    ],
+    "export_size_wh": [
+      784,
+      590
+    ],
+    "family_relative_scale": 1.15,
+    "scale_reference": "Rockmole Worker"
+  },
+  "rockmole_bull": {
+    "type": "grounded",
+    "anchor_xy": [
+      183,
+      775
+    ],
+    "anchor_uv": [
+      0.267153,
+      0.98852
+    ],
+    "support_samples_xy": [
+      [
+        183,
+        775
+      ],
+      [
+        498,
+        649
+      ]
+    ],
+    "description": "Low claw and hind feet",
+    "visible_bounds_ltrb": [
+      8,
+      9,
+      677,
+      776
+    ],
+    "export_size_wh": [
+      685,
+      784
+    ],
+    "family_relative_scale": 1.5,
+    "scale_reference": "Rockmole Worker"
+  },
+  "rockborer": {
+    "type": "grounded",
+    "anchor_xy": [
+      440,
+      507
+    ],
+    "anchor_uv": [
+      0.561224,
+      0.944134
+    ],
+    "support_samples_xy": [
+      [
+        440,
+        507
+      ]
+    ],
+    "description": "Underside of forward coil",
+    "visible_bounds_ltrb": [
+      9,
+      9,
+      775,
+      528
+    ],
+    "export_size_wh": [
+      784,
+      537
+    ],
+    "family_relative_scale": 1,
+    "scale_reference": "Rockborer"
+  },
+  "granite_venom": {
+    "type": "grounded",
+    "anchor_xy": [
+      426,
+      630
+    ],
+    "anchor_uv": [
+      0.543367,
+      0.985915
+    ],
+    "support_samples_xy": [
+      [
+        426,
+        630
+      ]
+    ],
+    "description": "Broad lower loop",
+    "visible_bounds_ltrb": [
+      8,
+      8,
+      776,
+      631
+    ],
+    "export_size_wh": [
+      784,
+      639
+    ],
+    "family_relative_scale": 0.9,
+    "scale_reference": "Rockborer"
+  },
+  "jewelfang": {
+    "type": "grounded",
+    "anchor_xy": [
+      342,
+      518
+    ],
+    "anchor_uv": [
+      0.436224,
+      0.943534
+    ],
+    "support_samples_xy": [
+      [
+        342,
+        518
+      ]
+    ],
+    "description": "Lower belly loop",
+    "visible_bounds_ltrb": [
+      8,
+      8,
+      775,
+      540
+    ],
+    "export_size_wh": [
+      784,
+      549
+    ],
+    "family_relative_scale": 1.1,
+    "scale_reference": "Rockborer"
+  },
+  "rock_queen": {
+    "type": "grounded",
+    "anchor_xy": [
+      392,
+      685
+    ],
+    "anchor_uv": [
+      0.5,
+      0.985612
+    ],
+    "support_samples_xy": [
+      [
+        392,
+        685
+      ]
+    ],
+    "description": "Broad lower two coils",
+    "visible_bounds_ltrb": [
+      9,
+      9,
+      775,
+      686
+    ],
+    "export_size_wh": [
+      784,
+      695
+    ],
+    "family_relative_scale": 1.65,
+    "scale_reference": "Rockborer"
+  },
+  "jelly_slime": {
+    "type": "grounded",
+    "anchor_xy": [
+      336,
+      518
+    ],
+    "anchor_uv": [
+      0.428571,
+      0.982922
+    ],
+    "support_samples_xy": [
+      [
+        336,
+        518
+      ]
+    ],
+    "description": "Pooled base",
+    "visible_bounds_ltrb": [
+      9,
+      8,
+      776,
+      519
+    ],
+    "export_size_wh": [
+      784,
+      527
+    ],
+    "family_relative_scale": 0.75,
+    "scale_reference": "Metal-Eating Ooze"
+  },
+  "metal_eating_ooze": {
+    "type": "grounded",
+    "anchor_xy": [
+      389,
+      405
+    ],
+    "anchor_uv": [
+      0.496173,
+      0.978261
+    ],
+    "support_samples_xy": [
+      [
+        389,
+        405
+      ]
+    ],
+    "description": "Lower contact lobes",
+    "visible_bounds_ltrb": [
+      8,
+      9,
+      776,
+      406
+    ],
+    "export_size_wh": [
+      784,
+      414
+    ],
+    "family_relative_scale": 1,
+    "scale_reference": "Metal-Eating Ooze"
+  },
+  "glowing_slime": {
+    "type": "grounded",
+    "anchor_xy": [
+      274,
+      768
+    ],
+    "anchor_uv": [
+      0.452893,
+      0.979592
+    ],
+    "support_samples_xy": [
+      [
+        274,
+        768
+      ]
+    ],
+    "description": "Pooled violet base",
+    "visible_bounds_ltrb": [
+      9,
+      8,
+      596,
+      776
+    ],
+    "export_size_wh": [
+      605,
+      784
+    ],
+    "family_relative_scale": 0.95,
+    "scale_reference": "Metal-Eating Ooze"
+  },
+  "millennia_slime": {
+    "type": "grounded",
+    "anchor_xy": [
+      416,
+      426
+    ],
+    "anchor_uv": [
+      0.530612,
+      0.974828
+    ],
+    "support_samples_xy": [
+      [
+        416,
+        426
+      ]
+    ],
+    "description": "Broad pooled underside",
+    "visible_bounds_ltrb": [
+      8,
+      8,
+      775,
+      428
+    ],
+    "export_size_wh": [
+      784,
+      437
+    ],
+    "family_relative_scale": 1.8,
+    "scale_reference": "Metal-Eating Ooze"
+  },
+  "juvenile_rook": {
+    "type": "grounded",
+    "anchor_xy": [
+      341,
+      551
+    ],
+    "anchor_uv": [
+      0.434949,
+      0.982175
+    ],
+    "support_samples_xy": [
+      [
+        341,
+        551
+      ]
+    ],
+    "description": "Lower talons, preserve raised step",
+    "visible_bounds_ltrb": [
+      10,
+      9,
+      775,
+      552
+    ],
+    "export_size_wh": [
+      784,
+      561
+    ],
+    "family_relative_scale": 0.65,
+    "scale_reference": "Rook Deadeye"
+  },
+  "rook_deadeye": {
+    "type": "grounded",
+    "anchor_xy": [
+      441,
+      668
+    ],
+    "anchor_uv": [
+      0.574967,
+      0.979472
+    ],
+    "support_samples_xy": [
+      [
+        441,
+        668
+      ],
+      [
+        577,
+        624
+      ]
+    ],
+    "description": "Two feet, preserve toe splay",
+    "visible_bounds_ltrb": [
+      14,
+      12,
+      756,
+      669
+    ],
+    "export_size_wh": [
+      767,
+      682
+    ],
+    "family_relative_scale": 1,
+    "scale_reference": "Rook Deadeye"
+  },
+  "rook_diver": {
+    "type": "airborne",
+    "anchor_xy": [
+      392,
+      258
+    ],
+    "anchor_uv": [
+      0.5,
+      0.529774
+    ],
+    "support_samples_xy": [],
+    "description": "Airborne chest; preserve talons below",
+    "visible_bounds_ltrb": [
+      9,
+      9,
+      776,
+      479
+    ],
+    "export_size_wh": [
+      784,
+      487
+    ],
+    "family_relative_scale": 1.15,
+    "scale_reference": "Rook Deadeye"
+  },
+  "rook_ripper": {
+    "type": "grounded",
+    "anchor_xy": [
+      436,
+      497
+    ],
+    "anchor_uv": [
+      0.556122,
+      0.943074
+    ],
+    "support_samples_xy": [
+      [
+        436,
+        497
+      ]
+    ],
+    "description": "Lower planted foot, lifted foot free",
+    "visible_bounds_ltrb": [
+      9,
+      9,
+      776,
+      518
+    ],
+    "export_size_wh": [
+      784,
+      527
+    ],
+    "family_relative_scale": 1.45,
+    "scale_reference": "Rook Deadeye"
+  },
+  "rockwolf_pup": {
+    "type": "grounded",
+    "anchor_xy": [
+      311,
+      481
+    ],
+    "anchor_uv": [
+      0.396684,
+      0.977642
+    ],
+    "support_samples_xy": [
+      [
+        311,
+        481
+      ]
+    ],
+    "description": "Forepaw below chest; running stride",
+    "visible_bounds_ltrb": [
+      9,
+      9,
+      776,
+      484
+    ],
+    "export_size_wh": [
+      784,
+      492
+    ],
+    "family_relative_scale": 0.6,
+    "scale_reference": "Rockwolf Hunter"
+  },
+  "rockwolf_hunter": {
+    "type": "grounded",
+    "anchor_xy": [
+      550,
+      466
+    ],
+    "anchor_uv": [
+      0.701531,
+      0.958848
+    ],
+    "support_samples_xy": [
+      [
+        360,
+        411
+      ],
+      [
+        550,
+        466
+      ]
+    ],
+    "description": "Nearest pads, preserve stagger",
+    "visible_bounds_ltrb": [
+      11,
+      9,
+      776,
+      477
+    ],
+    "export_size_wh": [
+      784,
+      486
+    ],
+    "family_relative_scale": 1,
+    "scale_reference": "Rockwolf Hunter"
+  },
+  "rockwolf_shaman": {
+    "type": "grounded",
+    "anchor_xy": [
+      153,
+      632
+    ],
+    "anchor_uv": [
+      0.195153,
+      0.984424
+    ],
+    "support_samples_xy": [
+      [
+        153,
+        632
+      ],
+      [
+        342,
+        564
+      ]
+    ],
+    "description": "Front paws under raised neck",
+    "visible_bounds_ltrb": [
+      8,
+      8,
+      776,
+      633
+    ],
+    "export_size_wh": [
+      784,
+      642
+    ],
+    "family_relative_scale": 1.05,
+    "scale_reference": "Rockwolf Hunter"
+  },
+  "rockwolf_alpha": {
+    "type": "grounded",
+    "anchor_xy": [
+      281,
+      612
+    ],
+    "anchor_uv": [
+      0.358418,
+      0.982343
+    ],
+    "support_samples_xy": [
+      [
+        281,
+        612
+      ],
+      [
+        442,
+        545
+      ]
+    ],
+    "description": "Paired nearer paws",
+    "visible_bounds_ltrb": [
+      9,
+      8,
+      776,
+      613
+    ],
+    "export_size_wh": [
+      784,
+      623
+    ],
+    "family_relative_scale": 1.35,
+    "scale_reference": "Rockwolf Hunter"
+  },
+  "rockwolf_she_devil": {
+    "type": "airborne",
+    "anchor_xy": [
+      228,
+      341
+    ],
+    "anchor_uv": [
+      0.536471,
+      0.434949
+    ],
+    "support_samples_xy": [],
+    "description": "Lunging chest; leave downward paw free",
+    "visible_bounds_ltrb": [
+      8,
+      12,
+      415,
+      776
+    ],
+    "export_size_wh": [
+      425,
+      784
+    ],
+    "family_relative_scale": 1.2,
+    "scale_reference": "Rockwolf Hunter"
+  },
+  "rockwolf_matriarch": {
+    "type": "grounded",
+    "anchor_xy": [
+      566,
+      569
+    ],
+    "anchor_uv": [
+      0.721939,
+      0.982729
+    ],
+    "support_samples_xy": [
+      [
+        218,
+        554
+      ],
+      [
+        378,
+        523
+      ],
+      [
+        566,
+        569
+      ],
+      [
+        607,
+        560
+      ]
+    ],
+    "description": "Forepaw under chest and hind paw",
+    "visible_bounds_ltrb": [
+      9,
+      9,
+      775,
+      570
+    ],
+    "export_size_wh": [
+      784,
+      579
+    ],
+    "family_relative_scale": 1.6,
+    "scale_reference": "Rockwolf Hunter"
+  },
+  "cairnhorn": {
+    "type": "grounded",
+    "anchor_xy": [
+      439,
+      686
+    ],
+    "anchor_uv": [
+      0.559949,
+      0.985632
+    ],
+    "support_samples_xy": [
+      [
+        59,
+        645
+      ],
+      [
+        439,
+        686
+      ]
+    ],
+    "description": "Planted hooves; lifted forehoof free",
+    "visible_bounds_ltrb": [
+      9,
+      8,
+      775,
+      687
+    ],
+    "export_size_wh": [
+      784,
+      696
+    ],
+    "family_relative_scale": 1.3,
+    "scale_reference": "Rockwolf Hunter (Cairnhorn only)"
+  },
+  "slateback": {
+    "type": "grounded",
+    "anchor_xy": [
+      479,
+      511
+    ],
+    "anchor_uv": [
+      0.610969,
+      0.982692
+    ],
+    "support_samples_xy": [
+      [
+        336,
+        450
+      ],
+      [
+        479,
+        511
+      ]
+    ],
+    "description": "Supporting leg tips, exclude feelers",
+    "visible_bounds_ltrb": [
+      8,
+      9,
+      776,
+      512
+    ],
+    "export_size_wh": [
+      784,
+      520
+    ],
+    "family_relative_scale": null,
+    "scale_reference": null
+  },
+  "punk_bat_slasher": {
+    "type": "airborne",
+    "anchor_xy": [
+      392,
+      253
+    ],
+    "anchor_uv": [
+      0.5,
+      0.528184
+    ],
+    "support_samples_xy": [],
+    "description": "Airborne sternum; protect blade clearance",
+    "visible_bounds_ltrb": [
+      8,
+      9,
+      776,
+      470
+    ],
+    "export_size_wh": [
+      784,
+      479
+    ],
+    "family_relative_scale": 1,
+    "scale_reference": "Punk Bat Slasher"
+  },
+  "punk_bat_singer": {
+    "type": "airborne",
+    "anchor_xy": [
+      431,
+      302
+    ],
+    "anchor_uv": [
+      0.549745,
+      0.538324
+    ],
+    "support_samples_xy": [],
+    "description": "Airborne torso; protect cheek and ornament clearance",
+    "visible_bounds_ltrb": [
+      9,
+      8,
+      776,
+      552
+    ],
+    "export_size_wh": [
+      784,
+      561
+    ],
+    "family_relative_scale": 0.95,
+    "scale_reference": "Punk Bat Slasher"
+  },
+  "punk_bat_biter": {
+    "type": "grounded",
+    "anchor_xy": [
+      554,
+      560
+    ],
+    "anchor_uv": [
+      0.706633,
+      0.977312
+    ],
+    "support_samples_xy": [
+      [
+        106,
+        501
+      ],
+      [
+        554,
+        560
+      ]
+    ],
+    "description": "Planted wing wrists and hind feet",
+    "visible_bounds_ltrb": [
+      10,
+      9,
+      775,
+      564
+    ],
+    "export_size_wh": [
+      784,
+      573
+    ],
+    "family_relative_scale": 1.1,
+    "scale_reference": "Punk Bat Slasher"
+  }
+}
